@@ -1,0 +1,90 @@
+{
+  "2026-10_ImprimerieDuCanal_F2026-0412.pdf": {
+    "fournisseur": "Imprimerie du Canal SARL",
+    "siret": "81245367900027",
+    "numero_facture": "F2026-0412",
+    "date_facture": "2026-10-03",
+    "date_echeance": "2026-11-02",
+    "montant_ht": 271.0,
+    "montant_tva": 54.2,
+    "montant_ttc": 325.2,
+    "taux_tva": 20.0
+  },
+  "facture_hebergement_nuagebleu_oct.pdf": {
+    "fournisseur": "NuageBleu Hosting SAS",
+    "siret": "90213478500019",
+    "numero_facture": "NB-2026-10-88431",
+    "date_facture": "2026-10-01",
+    "date_echeance": "2026-10-15",
+    "montant_ht": 40.89,
+    "montant_tva": 8.18,
+    "montant_ttc": 49.07,
+    "taux_tva": 20.0
+  },
+  "Facture_Marie_Lefort_graphisme.pdf": {
+    "fournisseur": "Marie Lefort - Graphiste",
+    "siret": "88412375600014",
+    "numero_facture": "2026-031",
+    "date_facture": "2026-10-12",
+    "date_echeance": "2026-11-11",
+    "montant_ht": 800.0,
+    "montant_tva": 0.0,
+    "montant_ttc": 800.0,
+    "taux_tva": 0.0
+  },
+  "FAC_EpicerieVerte_10-2026.pdf": {
+    "fournisseur": "L'Épicerie Verte",
+    "siret": "75398214600031",
+    "numero_facture": "EV-10-2026-117",
+    "date_facture": "2026-10-18",
+    "date_echeance": null,
+    "montant_ht": 193.2,
+    "montant_tva": 10.63,
+    "montant_ttc": 203.83,
+    "taux_tva": 5.5
+  },
+  "facture-transports-rapides-TR7781.pdf": {
+    "fournisseur": "Transports Rapides du Sud",
+    "siret": "52187634900045",
+    "numero_facture": "TR7781",
+    "date_facture": "2026-10-21",
+    "date_echeance": "2026-11-20",
+    "montant_ht": 280.0,
+    "montant_tva": 56.0,
+    "montant_ttc": 346.0,
+    "taux_tva": 20.0
+  },
+  "scan_facture_imprimerie_copie.pdf": {
+    "fournisseur": "Imprimerie du Canal SARL",
+    "siret": "81245367900027",
+    "numero_facture": "F2026-0412",
+    "date_facture": "2026-10-03",
+    "date_echeance": "2026-11-02",
+    "montant_ht": 271.0,
+    "montant_tva": 54.2,
+    "montant_ttc": 325.2,
+    "taux_tva": 20.0
+  },
+  "facture_scannee_garage_martin.pdf": {
+    "fournisseur": "Garage Martin & Fils",
+    "siret": "43128796500012",
+    "numero_facture": "GM-5521",
+    "date_facture": "2026-10-25",
+    "date_echeance": "2026-10-25",
+    "montant_ht": 509.5,
+    "montant_tva": 101.9,
+    "montant_ttc": 611.4,
+    "taux_tva": 20.0
+  },
+  "invoice_cowork_lesateliers_nov.pdf": {
+    "fournisseur": "Les Ateliers Coworking",
+    "siret": "84726193500022",
+    "numero_facture": "LAC-2026-1103",
+    "date_facture": "2026-11-03",
+    "date_echeance": "2026-11-10",
+    "montant_ht": 270.0,
+    "montant_tva": 54.0,
+    "montant_ttc": 324.0,
+    "taux_tva": 20.0
+  }
+}
