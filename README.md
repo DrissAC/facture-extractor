@@ -4,7 +4,8 @@ Un script Python qui lit un dossier de factures PDF et en sort un tableau Excel 
 
 L'extraction est faite par un LLM (OpenAI par défaut), puis chaque facture est vérifiée par du code classique avant d'arriver dans le fichier. Si les montants ne tombent pas juste ou si une facture apparaît deux fois, la ligne est surlignée et l'anomalie est expliquée dans un onglet à part.
 
-!\[Aperçu de l'export Excel](docs/apercu\_excel.png)
+<img width="1535" height="200" alt="apercu_excel" src="https://github.com/user-attachments/assets/2db020a5-d6bc-4597-9d44-aa60d5e25909" />
+
 
 ## Pourquoi
 
