@@ -84,4 +84,4 @@ Seuls les totaux sont extraits, pas les lignes de détail. Pour une facture avec
 
 ---
 
-Projet réalisé par Driss Ait-Chaite, développeur Python freelance. Contact : [Malt](https://www.malt.fr/profile/drissaitchaite)
+Projet réalisé par Driss Ait-Chaite, développeur freelance en automatisation et IA. Contact : [Malt](https://www.malt.fr/profile/drissaitchaite) · [LinkedIn](https://www.linkedin.com/in/drissaitchaite)
